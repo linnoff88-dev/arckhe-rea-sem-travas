@@ -2,8 +2,8 @@
 # rea-com-timeout.sh — roda um comando do REA (ou qualquer outro) com TETO de tempo e memória.
 #
 # Por quê: o REA 6.3.0 travou num app com um arquivo JS único gigante e ignorou o SIGTERM
-# (precisou matar o processo órfão pelo PID). Na 6.4.0 o mesmo app terminou (94,5 s), mas
-# o teto continua sendo a proteção barata contra a próxima trava.
+# (precisou matar o processo órfêo pelo PID). Na 6.4.0 o mesmo app terminou (94,5 s), mas
+# o teto continua sendo a proteçêo barata contra a próxima trava.
 #
 # Uso:
 #   scripts/rea-com-timeout.sh [-t SEGUNDOS] [-m MEMORIA] -- COMANDO [ARGS...]
@@ -14,10 +14,10 @@
 #
 # Como mata:
 #   - Com systemd do usuário (host Linux): systemd-run --user --scope com RuntimeMaxSec e
-#     MemoryMax. Ao estourar, o systemd mata o escopo inteiro (inclusive netos/órfãos).
+#     MemoryMax. Ao estourar, o systemd mata o escopo inteiro (inclusive netos/órfêos).
 #   - Sem systemd (ex.: dentro do container do dsh): GNU timeout manda SIGTERM ao grupo de
 #     processos e, 10 s depois, SIGKILL (-k 10) para quem ignorou o SIGTERM.
-# Código de saída 124 (timeout) ou 137 (morto) = estourou o teto; leia como "não terminou".
+# Código de saída 124 (timeout) ou 137 (morto) = estourou o teto; leia como "nêo terminou".
 set -euo pipefail
 
 T=600

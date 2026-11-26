@@ -1,14 +1,14 @@
-# 3. Iterar (os ajustes depois da 1ª versão)
+# 3. Iterar (os ajustes depois da 1ª versêo)
 
 Um pedido por vez. Teste entre um e outro.
 
 ```text
-Abri a versão 1. O que não funcionou: <DESCREVA O QUE VIU, com a mensagem de erro se houver>.
+Abri a versêo 1. O que nêo funcionou: <DESCREVA O QUE VIU, com a mensagem de erro se houver>.
 Corrija só isso, rode de novo e me diga como confirmar que ficou certo.
 ```
 
 ```text
-Agora ajuste a aparência: fonte <FONTE>, tema escuro, botões maiores. Não mude o comportamento.
+Agora ajuste a aparência: fonte <FONTE>, tema escuro, botões maiores. Nêo mude o comportamento.
 ```
 
 ```text
@@ -16,13 +16,13 @@ Acrescente exportar para <FORMATO(S)>. Use biblioteca aberta e diga qual escolhe
 ```
 
 ```text
-Faça uma revisão final: liste cada função do app, diga se foi testada e como.
-Marque o que é "não testado".
+Faça uma revisêo final: liste cada funçêo do app, diga se foi testada e como.
+Marque o que é "nêo testado".
 ```
 
 ## Quando o agente empaca
 
 ```text
 Pare. Resuma em 5 linhas o que já tentou, o que deu erro e qual é a hipótese.
-Não rode mais nada até eu responder.
+Nêo rode mais nada até eu responder.
 ```
