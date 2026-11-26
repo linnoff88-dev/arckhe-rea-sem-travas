@@ -1,6 +1,6 @@
 # REA sin trabas
 
-[![Tu agente sin trabas](guia/assets/banner-es.jpg)](https://inematds.github.io/rea-sem-travas/guia/es/)
+[![Tu agente sin trabas](guia/assets/banner-es.jpg)](https://linnoff88-dev.github.io/arckhe-/guia/es/)
 
 **🇧🇷 [Português](README.md) · 🇺🇸 [English](README.en.md) · 🇪🇸 [Español](README.es.md)**
 
@@ -10,11 +10,11 @@ Esta es una guía para recrear un programa de computadora a tu manera usando tre
 
 ## 📖 Guía de uso
 
-Guía completa (landing + paso a paso): **https://inematds.github.io/rea-sem-travas/guia/es/**
+Guía completa (landing + paso a paso): **https://linnoff88-dev.github.io/arckhe-/guia/es/**
 
 ## 🎬 Mira el video
 
-**https://inematds.github.io/rea-sem-travas/videos/**
+**https://linnoff88-dev.github.io/arckhe-/videos/**
 
 ## Las tres piezas
 
@@ -81,9 +81,9 @@ App de video de Mac recreada con otro nombre y velocidad granular: ~80% en una s
 
 ## Ver también
 
-- Guía anterior, con la técnica y los casos (en portugués): [inematds/rea-engenharia-reversa](https://inematds.github.io/rea-engenharia-reversa/guia/)
+- Guía anterior, con la técnica y los casos (en portugués): [linnoff88-dev/rea-engenharia-reversa](https://linnoff88-dev.github.io/arckhe-/guia/)
 - REA: [github.com/morluto/rea](https://github.com/morluto/rea) · [rea.tools](https://rea.tools/)
 
 ## Licencia
 
-MIT. Contenido abierto y gratuito de **[INEMA.CLUB](https://inema.club)**.
+MIT. Contenido abierto y gratuito de **[ARCKHÉ AI](https://ARCKHÉ AI)**.

@@ -5,9 +5,9 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>REA sin restricciones — tu agente de ingeniería inversa en tu computadora</title>
 <meta name="description" content="Cómo recrear una app de computadora a tu manera con un modelo abierto sin restricciones en Ollama, el harness local dsh y REA (MCP que conecta Ghidra). Paso a paso, prompts, límites y uso responsable.">
-<link rel="alternate" hreflang="pt-BR" href="https://inematds.github.io/rea-sem-travas/guia/">
-<link rel="alternate" hreflang="en" href="https://inematds.github.io/rea-sem-travas/guia/en/">
-<link rel="alternate" hreflang="es" href="https://inematds.github.io/rea-sem-travas/guia/es/">
+<link rel="alternate" hreflang="pt-BR" href="https://linnoff88-dev.github.io/arckhe-/guia/">
+<link rel="alternate" hreflang="en" href="https://linnoff88-dev.github.io/arckhe-/guia/en/">
+<link rel="alternate" hreflang="es" href="https://linnoff88-dev.github.io/arckhe-/guia/es/">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Sora:wght@400;600;800&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
@@ -39,8 +39,8 @@
   nav .brand{display:flex;align-items:center;gap:8px;font-family:Sora;font-weight:800;letter-spacing:-.02em;color:var(--amb)}
   nav .brand .emoji{font-size:1.25rem}
   nav .sep{color:var(--mut);opacity:.45}
-  nav .inema{color:var(--sky);font-weight:600;font-size:.88rem;font-family:Sora}
-  nav .inema:hover{filter:brightness(1.15)}
+  nav .ARCKHÉ{color:var(--sky);font-weight:600;font-size:.88rem;font-family:Sora}
+  nav .ARCKHÉ:hover{filter:brightness(1.15)}
   nav .pro{color:var(--pro);font-weight:600;font-size:.88rem;font-family:Sora}
   nav .pro:hover{filter:brightness(1.15)}
   nav .clubpro{display:inline-flex;align-items:center;gap:6px}
@@ -118,9 +118,9 @@
   <a class="brand" href="#top"><span class="emoji">🔓</span> REA sin trabas</a>
   <span class="sep">|</span>
   <span class="clubpro">
-    <a class="inema" href="https://inema.club" target="_blank" rel="noopener">INEMA.CLUB</a>
+    <a class="ARCKHÉ" href="https://ARCKHÉ AI" target="_blank" rel="noopener">ARCKHÉ AI</a>
     <span class="sep">-</span>
-    <a class="pro" href="https://inema.pro" target="_blank" rel="noopener">PRO</a>
+    <a class="pro" href="https://ARCKHÉ.pro" target="_blank" rel="noopener">PRO</a>
   </span>
   <div class="links">
     <a class="sec" href="#oque">Qué es</a>
@@ -131,7 +131,7 @@
     <a class="sec" href="#responsavel">Uso responsable</a>
     <span class="lang"><a href="../">PT</a><a href="../en/">EN</a><a class="on" href="./">ES</a></span>
     <button class="tgl" id="themeToggle" aria-label="Cambiar tema" title="Cambiar tema">🌙</button>
-    <a class="btn" href="https://github.com/inematds/rea-sem-travas" target="_blank" rel="noopener">GitHub</a>
+    <a class="btn" href="https://github.com/linnoff88-dev/rea-sem-travas" target="_blank" rel="noopener">GitHub</a>
   </div>
 </div></nav>
 
@@ -144,7 +144,7 @@
       <p class="lead">Un modelo abierto que no rechaza la ingeniería inversa legítima, el harness dsh en local y REA conectando Ghidra. Le indicas una app y pides tu propia versión.</p>
       <div class="cta">
         <a class="btn" href="#guia">Empezar el paso a paso</a>
-        <a class="btn ghost" href="https://github.com/inematds/rea-sem-travas" target="_blank" rel="noopener">Ver en GitHub</a>
+        <a class="btn ghost" href="https://github.com/linnoff88-dev/rea-sem-travas" target="_blank" rel="noopener">Ver en GitHub</a>
       </div>
     </div>
     <figure><img src="../assets/banner-es.jpg" alt="Tu agente sin trabas: modelo abierto + harness local + REA"></figure>
@@ -226,7 +226,7 @@
 <section id="guia"><div class="wrap">
   <span class="chip">Paso a paso</span>
   <h2>Cinco pasos, del harness a tu versión</h2>
-  <p class="sub">Los prompts completos para copiar y pegar están en la carpeta <a href="https://github.com/inematds/rea-sem-travas/tree/main/prompts" target="_blank" rel="noopener">prompts/</a> del repositorio (en portugués).</p>
+  <p class="sub">Los prompts completos para copiar y pegar están en la carpeta <a href="https://github.com/linnoff88-dev/rea-sem-travas/tree/main/prompts" target="_blank" rel="noopener">prompts/</a> del repositorio (en portugués).</p>
 
   <div class="step"><div class="b">1</div><div>
     <h3>Inicia el harness en modo local</h3>
@@ -386,7 +386,7 @@ No ejecutes nada más hasta que te responda.</span>   <span class="c"># cuando e
   <span class="chip">Vídeo</span>
   <h2>Mira el video</h2>
   <p class="sub">El video de esta guía, con el paso a paso explicado.</p>
-  <a class="btn" href="https://inematds.github.io/rea-sem-travas/videos/">▶ Ver el video</a>
+  <a class="btn" href="https://linnoff88-dev.github.io/arckhe-/videos/">▶ Ver el video</a>
 </div></section>
 
 <section id="medido"><div class="wrap">
@@ -414,15 +414,15 @@ No ejecutes nada más hasta que te responda.</span>   <span class="c"># cuando e
   <div class="phase"><div class="tag">Fase 1</div><div class="d"><strong>Medir un modelo sin restricciones en dsh</strong><span>Descargar <code>huihui_ai/Qwen3.8-abliterated:27b</code> cuando haya espacio en disco y ejecutar el camino A en una app pequeña de Electron: tiempo, memoria, cuántas solicitudes hasta la primera versión.</span></div></div>
   <div class="phase"><div class="tag">Fase 2</div><div class="d"><strong>REA como MCP en dsh</strong><span>Aplicar <code>cordis.patch.yml</code>, confirmar las herramientas <code>mcp__rea__…</code> en el panel y el valor de <code>toolCallTimeoutMs</code>.</span></div></div>
   <div class="phase"><div class="tag">Fase 3</div><div class="d"><strong>Ghidra en Linux ARM64</strong><span>JDK 21 + Ghidra 12.1.x con el descompilador <code>linux_arm_64</code>, visibles en el contenedor, para binarios nativos.</span></div></div>
-  <p class="mut" style="margin-top:22px">Guía anterior, con la técnica, los casos y la nueva prueba de 6.4.0: <a href="https://inematds.github.io/rea-engenharia-reversa/guia/" target="_blank" rel="noopener">REA, ingeniería inversa con IA</a> (en portugués). Repositorio de REA: <a href="https://github.com/morluto/rea" target="_blank" rel="noopener">morluto/rea</a> (MIT, ~147 mil estrellas al 12/10/2026).</p>
+  <p class="mut" style="margin-top:22px">Guía anterior, con la técnica, los casos y la nueva prueba de 6.4.0: <a href="https://linnoff88-dev.github.io/arckhe-/guia/" target="_blank" rel="noopener">REA, ingeniería inversa con IA</a> (en portugués). Repositorio de REA: <a href="https://github.com/morluto/rea" target="_blank" rel="noopener">morluto/rea</a> (MIT, ~147 mil estrellas al 12/10/2026).</p>
 </div></section>
 
 <footer>
   <div class="wrap">
     <div class="pill">dsh</div><div class="pill">Ollama</div><div class="pill">REA</div><div class="pill">Ghidra</div>
     <p style="margin-top:18px">REA sin bloqueos · contenido abierto y gratuito ·
-      <a href="https://github.com/inematds/rea-sem-travas">inematds/rea-sem-travas</a> ·
-      <a href="https://inema.club">INEMA.CLUB</a></p>
+      <a href="https://github.com/linnoff88-dev/rea-sem-travas">linnoff88-dev/rea-sem-travas</a> ·
+      <a href="https://ARCKHÉ AI">ARCKHÉ AI</a></p>
   </div>
 </footer>
 

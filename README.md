@@ -6,7 +6,7 @@
 </div>
 
 
-[![Seu agente sem travas](guia/assets/banner.jpg)](https://inematds.github.io/rea-sem-travas/guia/)
+[![Seu agente sem travas](guia/assets/banner.jpg)](https://linnoff88-dev.github.io/arckhe-/guia/)
 
 **ê°Å¸â¡Â§ê°Å¸â¡Â· [PortuguêÂªs](README.md) êÂ· ê°Å¸â¡Âºê°Å¸â¡Â¸ [English](README.en.md) êÂ· ê°Å¸â¡Âªê°Å¸â¡Â¸ [EspaêÂ±ol](README.es.md)**
 
@@ -16,11 +16,11 @@ Este êÂ© um guia em portuguêÂªs para recriar um programa de computador
 
 ## ê°Å¸ââ Guia de uso
 
-Guia completo (landing + passo a passo): **https://inematds.github.io/rea-sem-travas/guia/**
+Guia completo (landing + passo a passo): **https://linnoff88-dev.github.io/arckhe-/guia/**
 
 ## ê°Å¸Å½Â¬ Assista ao vêÂ­deo
 
-**https://inematds.github.io/rea-sem-travas/videos/**
+**https://linnoff88-dev.github.io/arckhe-/videos/**
 
 ## As trêÂªs peêÂ§as
 
@@ -87,12 +87,12 @@ App de vêÂ­deo do Mac refeito com outro nome e velocidade granular: ~80% nu
 
 ## Veja tambêÂ©m
 
-- Guia anterior, com a têÂ©cnica e os casos: [inematds/rea-engenharia-reversa](https://inematds.github.io/rea-engenharia-reversa/guia/)
+- Guia anterior, com a têÂ©cnica e os casos: [linnoff88-dev/rea-engenharia-reversa](https://linnoff88-dev.github.io/arckhe-/guia/)
 - REA: [github.com/morluto/rea](https://github.com/morluto/rea) êÂ· [rea.tools](https://rea.tools/)
 
 ## LicenêÂ§a
 
-MIT. ConteêÂºdo aberto e gratuito do **[INEMA.CLUB](https://inema.club)**.
+MIT. ConteêÂºdo aberto e gratuito do **[ARCKHÉ AI](https://ARCKHÉ AI)**.
 
 ---
 

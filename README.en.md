@@ -1,6 +1,6 @@
 # REA without restrictions
 
-[![Your unrestricted agent](guia/assets/banner-en.jpg)](https://inematds.github.io/rea-sem-travas/guia/en/)
+[![Your unrestricted agent](guia/assets/banner-en.jpg)](https://linnoff88-dev.github.io/arckhe-/guia/en/)
 
 **🇧🇷 [Português](README.md) · 🇺🇸 [English](README.en.md) · 🇪🇸 [Español](README.es.md)**
 
@@ -10,11 +10,11 @@ This is a guide for recreating a computer program your way using three open comp
 
 ## 📖 Usage guide
 
-Complete guide (landing page + walkthrough): **https://inematds.github.io/rea-sem-travas/guia/en/**
+Complete guide (landing page + walkthrough): **https://linnoff88-dev.github.io/arckhe-/guia/en/**
 
 ## 🎬 Watch the video
 
-**https://inematds.github.io/rea-sem-travas/videos/**
+**https://linnoff88-dev.github.io/arckhe-/videos/**
 
 ## The three components
 
@@ -81,9 +81,9 @@ Mac video app recreated with another name and granular speed control: ~80% in on
 
 ## See also
 
-- Previous guide, with the technique and examples: [inematds/rea-engenharia-reversa](https://inematds.github.io/rea-engenharia-reversa/guia/) (in Portuguese)
+- Previous guide, with the technique and examples: [linnoff88-dev/rea-engenharia-reversa](https://linnoff88-dev.github.io/arckhe-/guia/) (in Portuguese)
 - REA: [github.com/morluto/rea](https://github.com/morluto/rea) · [rea.tools](https://rea.tools/)
 
 ## License
 
-MIT. Open and free content from **[INEMA.CLUB](https://inema.club)**.
+MIT. Open and free content from **[ARCKHÉ AI](https://ARCKHÉ AI)**.
