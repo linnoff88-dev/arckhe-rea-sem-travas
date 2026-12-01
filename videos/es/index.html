@@ -6,14 +6,42 @@ a{color:#FFC300}h1{font-size:clamp(1.8rem,5vw,2.8rem);line-height:1.15;margin:.4
 .card{background:#1D2D44;border:1px solid #3E5C76;border-radius:16px;padding:20px;margin:28px 0}.card h2{margin:0 0 4px;font-size:1.3rem}.card h2 span{color:#748CAB;font-size:1rem;font-weight:500}
 video{width:100%;aspect-ratio:16/9;background:#0a0f19;border-radius:12px}.grade{display:grid;grid-template-columns:repeat(auto-fill,minmax(220px,1fr));gap:16px;margin-top:12px}.grade video{aspect-ratio:9/16}.grade p{margin:6px 0 0;font-size:15px}
 summary{cursor:pointer;color:#FFC300;margin-top:8px}button{display:block;background:#0D1321;color:#F0EBD8;border:1px solid #3E5C76;border-radius:8px;padding:10px 12px;margin:6px 0;text-align:left;cursor:pointer;width:100%;font:inherit}
-:focus-visible{outline:3px solid #FFC300;outline-offset:3px}footer{color:#748CAB;font-size:15px;margin-top:40px}</style></head>
+:focus-visible{outline:3px solid #FFC300;outline-offset:3px}footer{color:#748CAB;font-size:15px;margin-top:40px}
+/* === ARCKHÉ Responsive === */
+@media (max-width: 768px) {
+    body { font-size: 15px; }
+    .wrap, .container, .maxw { padding: 0 1rem; }
+    h1 { font-size: 1.8rem; }
+    h2 { font-size: 1.4rem; }
+    h3 { font-size: 1.2rem; }
+    .grid, .cols { grid-template-columns: 1fr; }
+    .nav, .menu { flex-wrap: wrap; }
+    .btn, .cta { width: 100%; text-align: center; }
+    .hero, .banner { padding: 2rem 1rem; }
+    table { display: block; overflow-x: auto; }
+    pre { font-size: 0.8rem; overflow-x: auto; }
+    img, video { max-width: 100%; height: auto; }
+}
+@media (max-width: 480px) {
+    body { font-size: 14px; }
+    h1 { font-size: 1.5rem; }
+    h2 { font-size: 1.2rem; }
+    .grid, .cols { grid-template-columns: 1fr; }
+    .btn, .cta { padding: 0.7rem 1rem; }
+}
+@media (min-width: 1200px) {
+    .wrap, .container { max-width: 1100px; margin: 0 auto; }
+}
+/* Viewport meta (se não existir) */
+
+</style></head>
 <body><main><nav><span style="float:right"><a href="../" hreflang="pt">PT</a> · <b>ES</b></span><a href="https://ARCKHÉ AI">ARCKHÉ AI</a> · <a href="../../guia/es/">Guía</a> · <a href="https://github.com/linnoff88-dev/rea-sem-travas">GitHub</a></nav>
 <h1>¿La IA dijo que no? <b>Rompe la restricción.</b></h1>
 <p class="lead">Un modelo abierto sin traba, el harness de DeepSeek y REA con Ghidra rehicieron el reproductor de video de Mac, con velocidad libre, por cuatro dólares. Las tres piezas, dónde todavía falla y cómo usarlo con responsabilidad. El paso a paso está en la <a href="../../guia/es/">guía</a>.</p>
 <section class="card" id="sin-trabas"><h2>Tu agente sin trabas <span>1min26s</span></h2>
-<video controls preload="metadata" playsinline poster="poster-sin-trabas.jpg"><source src="https://github.com/linnoff88-dev/rea-sem-travas/releases/download/video-v2.0.0/rea-sem-travas-es.mp4" type="video/mp4"><track default kind="subtitles" src="sin-trabas.vtt" srclang="es" label="Español"></video>
-<p><a href="https://github.com/linnoff88-dev/rea-sem-travas/releases/download/video-v2.0.0/rea-sem-travas-es.mp4">Descargar MP4</a> · <a href="https://github.com/linnoff88-dev/rea-sem-travas/releases/download/video-v2.0.0/rea-sem-travas-es.srt">Descargar subtítulos</a></p>
+<video controls preload="metadata" playsinline poster="poster-sin-trabas.jpg"><source src="https://github.com/linnoff88-dev/arckhe-rea-sem-travas/releases/download/video-v2.0.0/rea-sem-travas-es.mp4" type="video/mp4"><track default kind="subtitles" src="sin-trabas.vtt" srclang="es" label="Español"></video>
+<p><a href="https://github.com/linnoff88-dev/arckhe-rea-sem-travas/releases/download/video-v2.0.0/rea-sem-travas-es.mp4">Descargar MP4</a> · <a href="https://github.com/linnoff88-dev/arckhe-rea-sem-travas/releases/download/video-v2.0.0/rea-sem-travas-es.srt">Descargar subtítulos</a></p>
 <details open><summary>Capítulos</summary><button type="button" data-time="0">00:00 · Rompe la restricción</button><button type="button" data-time="12">00:13 · Los modelos famosos se bloquean</button><button type="button" data-time="28">00:28 · El reproductor a su manera</button><button type="button" data-time="46">00:46 · Banco de trabajo, cerebro y manos</button><button type="button" data-time="61">01:01 · Ochenta por ciento</button><button type="button" data-time="72">01:12 · Tu agente sin barreras</button><button type="button" data-time="81">01:22 · El paso a paso</button></details></section>
-<section class="card" id="cortos"><h2>Versión corta <span>9:16</span></h2><div class="grade"><div><video controls preload="metadata" playsinline poster="poster-r7e-rea-sem-travas-es.jpg"><source src="https://github.com/linnoff88-dev/rea-sem-travas/releases/download/video-v2.0.0/r7e-rea-sem-travas-es.mp4" type="video/mp4"></video><p>Reel: ¿la IA dijo que no? Rompe la traba · 33s · <a href="https://github.com/linnoff88-dev/rea-sem-travas/releases/download/video-v2.0.0/r7e-rea-sem-travas-es.mp4">MP4</a></p></div></div></section>
+<section class="card" id="cortos"><h2>Versión corta <span>9:16</span></h2><div class="grade"><div><video controls preload="metadata" playsinline poster="poster-r7e-rea-sem-travas-es.jpg"><source src="https://github.com/linnoff88-dev/arckhe-rea-sem-travas/releases/download/video-v2.0.0/r7e-rea-sem-travas-es.mp4" type="video/mp4"></video><p>Reel: ¿la IA dijo que no? Rompe la traba · 33s · <a href="https://github.com/linnoff88-dev/arckhe-rea-sem-travas/releases/download/video-v2.0.0/r7e-rea-sem-travas-es.mp4">MP4</a></p></div></div></section>
 <footer>Producido con <a href="https://linnoff88-dev.github.io/arckhe-/guia/">Explicavideos v2</a>. <a href="https://linnoff88-dev.github.io/arckhe-/videos/es/">Todos los videos sobre REA</a>. Contenido abierto y gratuito de <a href="https://ARCKHÉ AI">ARCKHÉ AI</a>.</footer></main>
 <script>document.querySelectorAll('[data-time]').forEach(b=>b.addEventListener('click',()=>{const v=b.closest('.card').querySelector('video');v.currentTime=Number(b.dataset.time);v.play();}));</script></body></html>

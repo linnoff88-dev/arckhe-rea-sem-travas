@@ -5,13 +5,41 @@ a{color:#FFC300}h1{font-size:clamp(1.8rem,5vw,2.8rem);line-height:1.15;margin:.4
 .card{background:#1D2D44;border:1px solid #3E5C76;border-radius:16px;padding:20px;margin:28px 0}.card h2{margin:0 0 4px;font-size:1.3rem}.card h2 span{color:#748CAB;font-size:1rem;font-weight:500}
 video{width:100%;aspect-ratio:16/9;background:#0a0f19;border-radius:12px}
 summary{cursor:pointer;color:#FFC300;margin-top:8px}button{display:block;background:#0D1321;color:#F0EBD8;border:1px solid #3E5C76;border-radius:8px;padding:10px 12px;margin:6px 0;text-align:left;cursor:pointer;width:100%;font:inherit}
-:focus-visible{outline:3px solid #FFC300;outline-offset:3px}footer{color:#748CAB;font-size:15px;margin-top:40px}</style></head>
+:focus-visible{outline:3px solid #FFC300;outline-offset:3px}footer{color:#748CAB;font-size:15px;margin-top:40px}
+/* === ARCKHÉ Responsive === */
+@media (max-width: 768px) {
+    body { font-size: 15px; }
+    .wrap, .container, .maxw { padding: 0 1rem; }
+    h1 { font-size: 1.8rem; }
+    h2 { font-size: 1.4rem; }
+    h3 { font-size: 1.2rem; }
+    .grid, .cols { grid-template-columns: 1fr; }
+    .nav, .menu { flex-wrap: wrap; }
+    .btn, .cta { width: 100%; text-align: center; }
+    .hero, .banner { padding: 2rem 1rem; }
+    table { display: block; overflow-x: auto; }
+    pre { font-size: 0.8rem; overflow-x: auto; }
+    img, video { max-width: 100%; height: auto; }
+}
+@media (max-width: 480px) {
+    body { font-size: 14px; }
+    h1 { font-size: 1.5rem; }
+    h2 { font-size: 1.2rem; }
+    .grid, .cols { grid-template-columns: 1fr; }
+    .btn, .cta { padding: 0.7rem 1rem; }
+}
+@media (min-width: 1200px) {
+    .wrap, .container { max-width: 1100px; margin: 0 auto; }
+}
+/* Viewport meta (se não existir) */
+
+</style></head>
 <body><main><nav><a href="https://ARCKHÉ AI">ARCKHÉ AI</a> · <a href="../guia/">Guia</a> · <a href="https://github.com/linnoff88-dev/rea-sem-travas">GitHub</a><span style="float:right"><b>PT</b> · <a href="es/" hreflang="es">ES</a></span></nav>
 <h1>A IA disse nêo? <b>Quebre a restriçêo.</b></h1>
 <p class="lead">Um modelo aberto sem trava, o harness da DeepSeek e o REA com o Ghidra refizeram o player de vídeo do Mac, com velocidade livre, por quatro dólares. As três peças, onde ainda falha e como usar com responsabilidade. O passo a passo está no <a href="../guia/">guia</a>.</p>
 <section class="card" id="sem-travas"><h2>Seu agente sem travas <span>1min17s</span></h2>
-<video controls preload="metadata" playsinline poster="poster.jpg"><source src="https://github.com/linnoff88-dev/rea-sem-travas/releases/download/video-v1.0.0/rea-sem-travas-16x9.mp4" type="video/mp4"><track default kind="subtitles" src="sem-travas.vtt" srclang="pt" label="Português"></video>
-<p><a href="https://github.com/linnoff88-dev/rea-sem-travas/releases/download/video-v1.0.0/rea-sem-travas-16x9.mp4">Baixar MP4</a> · <a href="https://github.com/linnoff88-dev/rea-sem-travas/releases/download/video-v1.0.0/rea-sem-travas-16x9.srt">Baixar legendas</a> · <a href="https://www.youtube.com/watch?v=ztEabnbVVkg">Ver no YouTube</a></p>
+<video controls preload="metadata" playsinline poster="poster.jpg"><source src="https://github.com/linnoff88-dev/arckhe-rea-sem-travas/releases/download/video-v1.0.0/rea-sem-travas-16x9.mp4" type="video/mp4"><track default kind="subtitles" src="sem-travas.vtt" srclang="pt" label="Português"></video>
+<p><a href="https://github.com/linnoff88-dev/arckhe-rea-sem-travas/releases/download/video-v1.0.0/rea-sem-travas-16x9.mp4">Baixar MP4</a> · <a href="https://github.com/linnoff88-dev/arckhe-rea-sem-travas/releases/download/video-v1.0.0/rea-sem-travas-16x9.srt">Baixar legendas</a> · <a href="https://www.youtube.com/watch?v=ztEabnbVVkg">Ver no YouTube</a></p>
 <details open><summary>Capítulos</summary><button type="button" data-time="0">00:00 · Quebre a restriçêo</button><button type="button" data-time="11">00:11 · Os modelos famosos travam</button><button type="button" data-time="24">00:24 · O player do jeito dele</button><button type="button" data-time="41">00:41 · Bancada, cérebro e mêos</button><button type="button" data-time="54">00:54 · Uns 80%</button><button type="button" data-time="65">01:05 · Seu agente sem barreira</button><button type="button" data-time="73">01:13 · O passo a passo</button></details></section>
 <section class="card" id="outros"><h2>Versêo curta <span>no YouTube</span></h2>
 <ul style="margin:8px 0 0;padding-left:20px;line-height:1.9">
