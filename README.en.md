@@ -1,6 +1,6 @@
 # REA without restrictions
 
-[![Your unrestricted agent](guia/assets/banner-en.jpg)](https://linnoff88-dev.github.io/arckhe-/guia/en/)
+[![Your unrestricted agent](guia/assets/capa/capa.png)](https://linnoff88-dev.github.io/arckhe-rea-sem-travas/guia/en/)
 
 **🇧🇷 [Português](README.md) · 🇺🇸 [English](README.en.md) · 🇪🇸 [Español](README.es.md)**
 
@@ -10,11 +10,11 @@ This is a guide for recreating a computer program your way using three open comp
 
 ## 📖 Usage guide
 
-Complete guide (landing page + walkthrough): **https://linnoff88-dev.github.io/arckhe-/guia/en/**
+Complete guide (landing page + walkthrough): **https://linnoff88-dev.github.io/arckhe-rea-sem-travas/guia/en/**
 
 ## 🎬 Watch the video
 
-**https://linnoff88-dev.github.io/arckhe-/videos/**
+**https://linnoff88-dev.github.io/arckhe-rea-sem-travas/arckhe-/videos/**
 
 ## The three components
 
@@ -81,7 +81,7 @@ Mac video app recreated with another name and granular speed control: ~80% in on
 
 ## See also
 
-- Previous guide, with the technique and examples: [linnoff88-dev/rea-engenharia-reversa](https://linnoff88-dev.github.io/arckhe-/guia/) (in Portuguese)
+- Previous guide, with the technique and examples: [linnoff88-dev/rea-engenharia-reversa](https://linnoff88-dev.github.io/arckhe-rea-sem-travas/guia/) (in Portuguese)
 - REA: [github.com/morluto/rea](https://github.com/morluto/rea) · [rea.tools](https://rea.tools/)
 
 ## License
