@@ -86,4 +86,4 @@ App de video de Mac recreada con otro nombre y velocidad granular: ~80% en una s
 
 ## Licencia
 
-MIT. Contenido abierto y gratuito de **[ARCKHÉ AI](https://ARCKHÉ AI)**.
+MIT. Contenido abierto y gratuito de **[ARCKHÉ AI](https://linnoff88-dev.github.io/arckhe-ai/)**.

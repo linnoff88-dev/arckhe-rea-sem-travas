@@ -86,4 +86,4 @@ Mac video app recreated with another name and granular speed control: ~80% in on
 
 ## License
 
-MIT. Open and free content from **[ARCKHÉ AI](https://ARCKHÉ AI)**.
+MIT. Open and free content from **[ARCKHÉ AI](https://linnoff88-dev.github.io/arckhe-ai/)**.
