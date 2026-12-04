@@ -1,6 +1,6 @@
 # REA sin trabas
 
-[![Tu agente sin trabas](guia/assets/capa/capa.png)](https://linnoff88-dev.github.io/arckhe-rea-sem-travas/guia/es/)
+[![Tu agente sin trabas](https://linnoff88-dev.github.io/arckhe-rea-sem-travas/guia/)](https://linnoff88-dev.github.io/arckhe-rea-sem-travas/guia/es/)
 
 **🇧🇷 [Português](README.md) · 🇺🇸 [English](README.en.md) · 🇪🇸 [Español](README.es.md)**
 

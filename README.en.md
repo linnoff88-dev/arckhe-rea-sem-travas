@@ -1,6 +1,6 @@
 # REA without restrictions
 
-[![Your unrestricted agent](guia/assets/capa/capa.png)](https://linnoff88-dev.github.io/arckhe-rea-sem-travas/guia/en/)
+[![Your unrestricted agent](https://linnoff88-dev.github.io/arckhe-rea-sem-travas/guia/)](https://linnoff88-dev.github.io/arckhe-rea-sem-travas/guia/en/)
 
 **🇧🇷 [Português](README.md) · 🇺🇸 [English](README.en.md) · 🇪🇸 [Español](README.es.md)**
 
