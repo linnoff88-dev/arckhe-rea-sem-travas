@@ -86,4 +86,4 @@ App de vídeo do Mac refeito com outro nome e velocidade granular: ~80% num pedi
 
 ## Licença
 
-MIT. Conteúdo aberto e gratuito do **[ARCKHÉ AI](https://linnoff88-dev.github.io/arckhe-rea-sem-travas)**.
+MIT. Conteúdo aberto e gratuito do **[ARCKHÉ AI](https://linnoff88-dev.github.io/arckhe-rea-sem-travas/)**.

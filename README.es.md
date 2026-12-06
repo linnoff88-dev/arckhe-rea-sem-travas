@@ -14,7 +14,7 @@ Guía completa (landing + paso a paso): **https://linnoff88-dev.github.io/arckhe
 
 ## 🎬 Mira el video
 
-**https://linnoff88-dev.github.io/arckhe-rea-sem-travas/arckhe-/videos/**
+**https://linnoff88-dev.github.io/arckhe-rea-sem-travas/videos/**
 
 ## Las tres piezas
 

@@ -14,7 +14,7 @@ Complete guide (landing page + walkthrough): **https://linnoff88-dev.github.io/a
 
 ## 🎬 Watch the video
 
-**https://linnoff88-dev.github.io/arckhe-rea-sem-travas/arckhe-/videos/**
+**https://linnoff88-dev.github.io/arckhe-rea-sem-travas/videos/**
 
 ## The three components
 
